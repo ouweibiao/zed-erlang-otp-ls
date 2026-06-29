@@ -1,0 +1,14 @@
+{
+  "lsp": {
+    "erlang-otp-ls": {
+      "binary": {
+        "path": "C:/Program Files/Erlang OTP/erl-23.3.4.20/bin/escript.exe",
+        "arguments": [
+          "C:/tools/erlang_ls-0.48.1/erlang_ls",
+          "--transport",
+          "stdio"
+        ]
+      }
+    }
+  }
+}

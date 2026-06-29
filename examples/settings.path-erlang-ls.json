@@ -1,0 +1,10 @@
+{
+  "lsp": {
+    "erlang-otp-ls": {
+      "binary": {
+        "path": "erlang_ls",
+        "arguments": ["--transport", "stdio"]
+      }
+    }
+  }
+}
